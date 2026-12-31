@@ -1,8 +1,26 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="68" viewBox="0 0 1200 68" fill="none" role="img" aria-label="Arshi — @Uiarshi">
+<defs>
+  <linearGradient id="glint" x1="0" y1="0" x2="1" y2="0">
+    <stop stop-color="#f1eee7" stop-opacity="0"/>
+    <stop offset=".5" stop-color="#f1eee7" stop-opacity=".95"/>
+    <stop offset="1" stop-color="#f1eee7" stop-opacity="0"/>
+  </linearGradient>
+  <style>
+.tw { animation: tw var(--d, 4s) ease-in-out var(--dl, 0s) infinite; }
+@keyframes tw { 0%, 100% { opacity: .3; } 50% { opacity: 1; } }
+.glint { animation: glint 5.6s ease-in-out var(--dl, 0s) infinite; opacity: 0; }
+@keyframes glint { 0%, 52% { transform: translateX(-80px); opacity: 0; } 60% { opacity: 1; } 88%, 100% { transform: translateX(var(--dist, 300px)); opacity: 0; } }
+@media (prefers-reduced-motion: reduce) { .tw, .glint { animation: none !important; } .glint { opacity: 0 !important; } }
+</style>
+</defs>
 <rect x=".75" y="10.75" width="1198.5" height="46.5" rx="16" fill="#060606" stroke="#f1eee7" stroke-opacity=".15" stroke-width="1.5"/>
 <path d="M48 34H450.50" stroke="#f1eee7" stroke-opacity=".18" stroke-width="1.2"/>
 <path d="M749.50 34H1152" stroke="#f1eee7" stroke-opacity=".18" stroke-width="1.2"/>
-<path d="M481.50 27.00 L483.60 31.90 L488.50 34.00 L483.60 36.10 L481.50 41.00 L479.40 36.10 L474.50 34.00 L479.40 31.90 Z" fill="#f1eee7" fill-opacity="0.85"/>
+<rect class="glint" x="749.50" y="33.2" width="64" height="1.6" rx=".8" fill="url(#glint)" style="--dist:338.5px"/>
+<g class="tw" style="--d:3.8s;--dl:-0.8s"><path d="M481.50 27.00 L483.60 31.90 L488.50 34.00 L483.60 36.10 L481.50 41.00 L479.40 36.10 L474.50 34.00 L479.40 31.90 Z" fill="#f1eee7" fill-opacity="0.9"/></g>
+<g class="tw" style="--d:4.5s;--dl:-2.4s"><path d="M718.50 27.00 L720.60 31.90 L725.50 34.00 L720.60 36.10 L718.50 41.00 L716.40 36.10 L711.50 34.00 L716.40 31.90 Z" fill="#f1eee7" fill-opacity="0.9"/></g>
+<g class="tw" style="--d:3.2s;--dl:-1.5s"><path d="M424.50 31.80 L425.16 33.34 L426.70 34.00 L425.16 34.66 L424.50 36.20 L423.84 34.66 L422.30 34.00 L423.84 33.34 Z" fill="#f1eee7" fill-opacity="0.75"/></g>
+<g class="tw" style="--d:4.1s;--dl:-3.0s"><path d="M779.50 31.80 L780.16 33.34 L781.70 34.00 L780.16 34.66 L779.50 36.20 L778.84 34.66 L777.30 34.00 L778.84 33.34 Z" fill="#f1eee7" fill-opacity="0.75"/></g>
 <g transform="translate(516.5 38.4)"><g fill="#f1eee7" fill-opacity="0.7">
 <path transform="translate(0.00 0.00) scale(0.01250 -0.01250)" d="M18 0 202 700H432L616 0H480L442 154H192L154 0ZM223 276H411L326 617H308Z"/>
 <path transform="translate(12.18 0.00) scale(0.01250 -0.01250)" d="M66 0V700H370Q436 700 485.0 677.0Q534 654 561.0 612.0Q588 570 588 513V501Q588 438 558.0 399.0Q528 360 484 342V324Q524 322 546.0 296.5Q568 271 568 229V0H436V210Q436 234 423.5 249.0Q411 264 382 264H198V0ZM198 384H356Q403 384 429.5 409.5Q456 435 456 477V487Q456 529 430.0 554.5Q404 580 356 580H198Z"/>
@@ -19,5 +37,4 @@
 <path transform="translate(151.25 0.00) scale(0.01250 -0.01250)" d="M66 0V700H198V411H458V700H590V0H458V291H198V0Z"/>
 <path transform="translate(163.70 0.00) scale(0.01250 -0.01250)" d="M66 0V700H198V0Z"/>
 </g></g>
-<path d="M718.50 27.00 L720.60 31.90 L725.50 34.00 L720.60 36.10 L718.50 41.00 L716.40 36.10 L711.50 34.00 L716.40 31.90 Z" fill="#f1eee7" fill-opacity="0.85"/>
 </svg>

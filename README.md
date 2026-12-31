@@ -1,22 +1,35 @@
 <div align="center">
-  <img src="assets/banner.svg" alt="Arshi — @Uiarshi · Web Developer" width="100%" />
+  <img src="assets/banner.svg?v=2" alt="Arshi — @Uiarshi · Web Developer" width="100%" />
+  <br /><br />
+  <img src="assets/typing.svg?v=2" alt="Typewriter strip cycling through roles" width="540" />
 </div>
 
 # Arshi — visual assets
 
 Monochrome SVG assets used by my GitHub profile ([@Uiarshi](https://github.com/Uiarshi)).
 All lettering is converted to outlines (Space Grotesk), so the files render the same everywhere.
+Everything is self-contained: no scripts, no external requests — just CSS and SMIL motion that runs inside GitHub README images.
 
 | File | Use |
 | --- | --- |
-| [`assets/banner.svg`](assets/banner.svg) | Profile banner — 1280 × 300 |
+| [`assets/banner.svg`](assets/banner.svg) | Animated profile banner — 1280 × 300 |
+| [`assets/typing.svg`](assets/typing.svg) | Typewriter strip, four phrases — 540 × 56 |
 | [`assets/card-safhe.svg`](assets/card-safhe.svg) | Project card, Safhe — 1200 × 200 |
 | [`assets/card-dashto.svg`](assets/card-dashto.svg) | Project card, Dashto — 1200 × 200 |
 | [`assets/card-salam.svg`](assets/card-salam.svg) | Project card, Salam — 1200 × 200 |
 | [`assets/card-sialk.svg`](assets/card-sialk.svg) | Project card, Sialk — 1200 × 200 |
 | [`assets/footer.svg`](assets/footer.svg) | Profile footer strip — 1200 × 68 |
 
-Used by the README at [Uiarshi/Uiarshi](https://github.com/Uiarshi/Uiarshi).
+## Magic layer
+
+- **Banner:** rotating dial and halo rings, orbiting sparks, sonar rings from the reticle, twinkling stars, rising dust, a shooting star across the top, a pulsing outline echo, and a light that runs along the rule.
+- **Typewriter strip:** four phrases typed character by character with a block caret, on a 24-second loop.
+- **Cards:** a glint that sweeps each card, a twinkling star, a nudging arrow and a breathing outline index.
+- **Footer:** twinkling stars and a glint along the line.
+
+The CSS animations pause under `prefers-reduced-motion: reduce`; the SMIL typewriter simply keeps going (it is the content of that strip).
+
+Used by the README at [Uiarshi/Uiarshi](https://github.com/Uiarshi/Uiarshi). When you regenerate an asset, bump the `?v=` query in that README so GitHub's image cache (camo) picks up the new file.
 
 ## Regenerating
 
@@ -27,13 +40,13 @@ python tools/gen.py
 ```
 
 <div align="center">
-  <img src="assets/card-safhe.svg" alt="Safhe card" width="100%" />
+  <img src="assets/card-safhe.svg?v=2" alt="Safhe card" width="100%" />
   <br /><br />
-  <img src="assets/card-dashto.svg" alt="Dashto card" width="100%" />
+  <img src="assets/card-dashto.svg?v=2" alt="Dashto card" width="100%" />
   <br /><br />
-  <img src="assets/card-salam.svg" alt="Salam card" width="100%" />
+  <img src="assets/card-salam.svg?v=2" alt="Salam card" width="100%" />
   <br /><br />
-  <img src="assets/card-sialk.svg" alt="Sialk card" width="100%" />
+  <img src="assets/card-sialk.svg?v=2" alt="Sialk card" width="100%" />
   <br /><br />
-  <img src="assets/footer.svg" alt="Footer strip" width="100%" />
+  <img src="assets/footer.svg?v=2" alt="Footer strip" width="100%" />
 </div>
