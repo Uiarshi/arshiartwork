@@ -1,7 +1,7 @@
 <div align="center">
-  <img src="assets/banner.svg?v=2" alt="Arshi — @Uiarshi · Web Developer" width="100%" />
+  <img src="assets/banner.svg?v=4" alt="Arshi — @Uiarshi · Web Developer" width="100%" />
   <br /><br />
-  <img src="assets/typing.svg?v=2" alt="Typewriter strip cycling through roles" width="540" />
+  <img src="assets/typing.svg?v=4" alt="Typewriter strip cycling through roles" width="540" />
 </div>
 
 # Arshi — visual assets
@@ -40,13 +40,13 @@ python tools/gen.py
 ```
 
 <div align="center">
-  <img src="assets/card-safhe.svg?v=2" alt="Safhe card" width="100%" />
+  <img src="assets/card-safhe.svg?v=4" alt="Safhe card" width="100%" />
   <br /><br />
-  <img src="assets/card-dashto.svg?v=2" alt="Dashto card" width="100%" />
+  <img src="assets/card-dashto.svg?v=4" alt="Dashto card" width="100%" />
   <br /><br />
-  <img src="assets/card-salam.svg?v=2" alt="Salam card" width="100%" />
+  <img src="assets/card-salam.svg?v=4" alt="Salam card" width="100%" />
   <br /><br />
-  <img src="assets/card-sialk.svg?v=2" alt="Sialk card" width="100%" />
+  <img src="assets/card-sialk.svg?v=4" alt="Sialk card" width="100%" />
   <br /><br />
-  <img src="assets/footer.svg?v=2" alt="Footer strip" width="100%" />
+  <img src="assets/footer.svg?v=4" alt="Footer strip" width="100%" />
 </div>
