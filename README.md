@@ -4,9 +4,9 @@
   <img src="assets/typing.svg?v=4" alt="Typewriter strip cycling through roles" width="540" />
 </div>
 
-# Arshi — visual assets
+# Arshi — artwork & visual assets
 
-Monochrome SVG assets used by my GitHub profile ([@Uiarshi](https://github.com/Uiarshi)).
+Monochrome artwork and SVG assets used by my GitHub profile ([@Uiarshi](https://github.com/Uiarshi)) and my [personal site](https://uiarshi.github.io/arshi/).
 All lettering is converted to outlines (Space Grotesk), so the files render the same everywhere.
 Everything is self-contained: no scripts, no external requests — just CSS and SMIL motion that runs inside GitHub README images.
 
